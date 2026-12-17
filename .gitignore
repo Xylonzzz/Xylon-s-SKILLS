@@ -1,0 +1,21 @@
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+location.json
+.xylon-study/
+
+# Personal records
+private/
+[A-Z]-*.json
+
+# Generated files
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,6 @@
+interface:
+  display_name: "终身学习与决策复盘 · Xylon"
+  short_description: "按已有基础带学，串联知识、个人经历与决策，追踪反馈并修正判断"
+  default_prompt: "用 $xylon-study 帮我处理这次学习、经历或选择。先看相关依据和我已确认的要求，给出最有帮助的下一步。"
+policy:
+  allow_implicit_invocation: false
