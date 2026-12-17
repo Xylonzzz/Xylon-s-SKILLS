@@ -1,0 +1,4 @@
+interface:
+  display_name: "华工课堂字幕"
+  short_description: "从百步梯学堂导出三种格式的字幕，生成带时间戳的阅读稿和逐课小结"
+  default_prompt: "用 $scut-subtitles 提取 Edge 里这门课的字幕，并把三种格式、Word 阅读稿和逐课小结保存到课程文件夹。"
